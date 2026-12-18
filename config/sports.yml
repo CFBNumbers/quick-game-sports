@@ -1,0 +1,30 @@
+sports:
+  NFL:
+    enabled: true
+    display_name: NFL
+    source: nflverse
+    season_type: regular
+  CFB:
+    enabled: true
+    display_name: College Football
+    source: collegefootballdata
+    season_type: regular
+  CBB:
+    enabled: true
+    display_name: Men's College Basketball
+    source: collegebasketballdata
+    season_type: regular
+  NBA:
+    enabled: false
+    display_name: NBA
+    source: pending
+  MLB:
+    enabled: false
+    display_name: MLB
+    source: pending
+
+defaults:
+  player_watch_count_per_team: 2
+  matchup_stat_count: 3
+  matchup_season_scope: full_season
+  feed_mode: combined
