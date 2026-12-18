@@ -1,0 +1,15 @@
+sport_code,stat_code,display_name,entity_type,category,higher_is_better,eligible_for_matchup,description,minimum_sample
+NFL,pass_epa_per_play,Pass EPA/play,team,offense,TRUE,TRUE,Expected points added per pass play,100
+NFL,pass_success_rate,Pass success rate,team,offense,TRUE,TRUE,Share of pass plays considered successful,100
+NFL,rush_epa_per_play,Rush EPA/play,team,offense,TRUE,TRUE,Expected points added per rush play,75
+NFL,rush_success_rate,Rush success rate,team,offense,TRUE,TRUE,Share of rush plays considered successful,75
+CFB,pass_epa_per_play,Pass EPA/play,team,offense,TRUE,TRUE,Expected points added per pass play,100
+CFB,pass_success_rate,Pass success rate,team,offense,TRUE,TRUE,Share of pass plays considered successful,100
+CFB,rush_epa_per_play,Rush EPA/play,team,offense,TRUE,TRUE,Expected points added per rush play,75
+CFB,rush_success_rate,Rush success rate,team,offense,TRUE,TRUE,Share of rush plays considered successful,75
+CBB,adj_off_eff,Adjusted Offensive Efficiency,team,offense,TRUE,TRUE,Points scored per 100 possessions adjusted for opponent strength,10
+CBB,adj_def_eff,Adjusted Defensive Efficiency,team,defense,FALSE,TRUE,Points allowed per 100 possessions adjusted for opponent strength,10
+CBB,efg_pct,Effective Field Goal Percentage,team,offense,TRUE,TRUE,Field goal percentage adjusted for three-point value,100
+CBB,turnover_rate,Turnover Rate,team,offense,FALSE,TRUE,Share of possessions ending in a turnover,100
+CBB,off_rebound_rate,Offensive Rebound Rate,team,offense,TRUE,TRUE,Share of available offensive rebounds secured,50
+CBB,ft_rate,Free Throw Rate,team,offense,TRUE,TRUE,Free throw attempts relative to field goal attempts,50
